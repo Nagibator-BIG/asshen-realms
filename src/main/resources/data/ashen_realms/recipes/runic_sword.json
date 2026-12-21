@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [" R ", " R ", " I "],
+  "key": {
+    "R": { "item": "ashen_realms:ruby" },
+    "I": { "item": "minecraft:stick" }
+  },
+  "result": { "item": "ashen_realms:runic_sword" }
+}

@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:diamond" },
+    { "item": "ashen_realms:rune_ingot" }
+  ],
+  "result": { "item": "ashen_realms:ruby", "count": 1 }
+}
